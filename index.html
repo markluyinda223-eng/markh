@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mark Heavenz · Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #1a0f2e, #0f172a);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: #e5e7eb;
+}
+
+.container {
+    width: 95%;
+    max-width: 600px;
+    background: rgba(20, 15, 35, 0.95);
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.8);
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 25px;
+    background: linear-gradient(135deg, #ff4ecd, #7c3aed);
+}
+
+.avatar {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.header h1 {
+    font-size: 24px;
+    color: white;
+}
+
+.subtitle {
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+.info {
+    font-size: 12px;
+    opacity: 0.8;
+}
+
+.section {
+    padding: 20px;
+}
+
+.section h2 {
+    margin-bottom: 10px;
+    font-size: 18px;
+    color: #f472b6;
+}
+
+.grid {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.card {
+    flex: 1 1 50%;
+    padding: 15px;
+}
+
+ul, ol {
+    padding-left: 18px;
+}
+
+li {
+    margin-bottom: 6px;
+    font-size: 14px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th, td {
+    padding: 10px;
+    font-size: 13px;
+}
+
+th {
+    background: #312e81;
+}
+
+tr:nth-child(even) {
+    background: #1f1b3a;
+}
+
+.project {
+    background: #1e1b4b;
+    padding: 12px;
+    border-radius: 12px;
+    margin-bottom: 10px;
+    transition: 0.3s;
+}
+
+.project:hover {
+    transform: translateY(-3px);
+    background: #312e81;
+}
+
+.footer {
+    text-align: center;
+    padding: 20px;
+    background: #0f172a;
+    border-top: 2px solid #7c3aed;
+}
+
+.footer h3 {
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+.icons {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.icon-box {
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    transition: 0.3s;
+}
+
+.icon-circle {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #ff4ecd, #7c3aed);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+}
+
+.icon-circle img {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+}
+
+.icon-box span {
+    font-size: 12px;
+    color: #cbd5f5;
+}
+
+.icon-box:hover {
+    transform: scale(1.1);
+}
+
+.small {
+    font-size: 11px;
+    margin-top: 15px;
+    opacity: 0.6;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <div class="avatar">
+            <img src="logo.jpg" alt="logo">
+        </div>
+        <div>
+            <h1>Mark Heavenz</h1>
+            <p class="subtitle">Junior Artist · Instrumentalist</p>
+            <p class="info">📍 Kampala | 🎓 Kyambogo University</p>
+        </div>
+    </div>
+
+    <div class="grid">
+        <div class="card">
+            <h2>🎓 Education</h2>
+            <ol>
+                <li>Kyambogo University (BITC)</li>
+                <li>St. Peter's SS Bombo</li>
+                <li>Lubiri SS</li>
+            </ol>
+        </div>
+
+        <div class="card">
+            <h2>⚡ Skills</h2>
+            <ul>
+                <li>Team collaboration</li>
+                <li>IT support</li>
+                <li>Problem solving</li>
+                <li>Music arrangement</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>📅 Weekly Schedule</h2>
+        <table>
+            <tr><th>Day</th><th>Activity</th></tr>
+            <tr><td>Monday</td><td>Classes</td></tr>
+            <tr><td>Tuesday</td><td>Lab Practice</td></tr>
+            <tr><td>Wednesday</td><td>Projects</td></tr>
+            <tr><td>Thursday</td><td>Music Practice</td></tr>
+            <tr><td>Friday</td><td>Relax & Jam</td></tr>
+        </table>
+    </div>
+
+    <div class="section">
+        <h2>✨ Projects</h2>
+
+        <div class="project">
+            <strong>🎵 Harmony Beats</strong><br>
+            Instrumental covers & compositions
+        </div>
+
+        <div class="project">
+            <strong>📀 Campus Music Collab</strong><br>
+            Group performance & coordination
+        </div>
+
+        <div class="project">
+            <strong>🖥️ Tech Maintenance</strong><br>
+            Computer troubleshooting
+        </div>
+    </div>
+
+    <div class="footer">
+        <h3>🔗 Let's Connect</h3>
+
+        <div class="icons">
+
+            <a href="https://wa.me/qr/6QDPKGVSNRPCM1" class="icon-box">
+                <div class="icon-circle">
+                    <img src="whatsapp.jpeg" alt="WhatsApp">
+                </div>
+                <span>WhatsApp</span>
+            </a>
+
+            <a href="https://www.tiktok.com/@markheavenz203" class="icon-box">
+                <div class="icon-circle">
+                    <img src="tiktok.png" alt="TikTok">
+                </div>
+                <span>TikTok</span>
+            </a>
+
+            <a href="mailto:markheavenz203@gmail.com" class="icon-box">
+                <div class="icon-circle">
+                    <img src="email.png" alt="Email">
+                </div>
+                <span>Email</span>
+            </a>
+
+        </div>
+
+        <p class="small">— musician · learner · creator —</p>
+    </div>
+
+</div>
+
+</body>
+</html>
